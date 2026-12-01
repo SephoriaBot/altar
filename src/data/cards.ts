@@ -1,5 +1,6 @@
 import type { Arc, Card, Element } from '../types';
 import { RANKS, RANK_SHORT, ROMAN, SUITS } from './lore.js';
+import { RWS_LONG } from './rws-long';
 
 // name|element|astrology|upright keywords|reversed keywords|upright|reversed|themes|tone
 // Tone is two characters, upright then reversed: + supportive, 0 mixed, - challenging.
@@ -170,5 +171,14 @@ MAJOR.split('\n').forEach((ln, i) => {
     });
   });
 });
+
+// Swap in the longer interpretations where they exist; other cards keep the short text above.
+for (const c of CARDS) {
+  const long = RWS_LONG[c.key];
+  if (long) {
+    c.up = long[0];
+    c.rev = long[1];
+  }
+}
 
 export const BY_SHORT = new Map(CARDS.map((c) => [c.short, c]));
