@@ -30,6 +30,8 @@ export default function App() {
   const [infoId, setInfoId] = useState<number | null>(null);
   const [toastMsg, setToastMsg] = useState('');
   const [readings, setReadings] = useState<SavedReading[]>([]);
+  // Where a reading was opened from, so Read can offer a way back.
+  const [backTo, setBackTo] = useState<'home' | 'journal' | null>(null);
 
   const toastTimer = useRef<number | undefined>(undefined);
 
@@ -178,6 +180,7 @@ export default function App() {
 
   const go = (t: Tab) => {
     setTab(t);
+    setBackTo(null);
     window.scrollTo(0, 0);
   };
 
@@ -188,6 +191,7 @@ export default function App() {
   };
 
   const openSaved = (s: SavedReading) => {
+    const from = tab === 'home' || tab === 'journal' ? tab : null;
     const isFree = s.spreadId === 'free';
 
     setRead((r) => ({
@@ -203,6 +207,7 @@ export default function App() {
     }));
 
     go('read');
+    setBackTo(from);
   };
 
   return (
@@ -267,6 +272,17 @@ export default function App() {
               onOpenReading={openSaved}
               onGoTo={go}
             />
+          )}
+
+          {tab === 'read' && backTo && (
+            <button
+              type="button"
+              className="btn ghost sm"
+              style={{ marginBottom: 12 }}
+              onClick={() => go(backTo)}
+            >
+              ← Back to {backTo === 'journal' ? 'Saved' : 'Home'}
+            </button>
           )}
 
           {tab === 'read' && (
