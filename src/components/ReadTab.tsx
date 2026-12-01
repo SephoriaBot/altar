@@ -7,7 +7,7 @@ import { analyze, focusLens, kwsOf, meaning, nm, normSlots, readingText, toEntri
 import { cardArt } from '../lib/art';
 import { drawCards } from '../lib/draw';
 import { cardFacts } from '../lib/facts';
-import { saveReadingRemote } from '../lib/storage';
+import { defaultRead, saveReadingRemote } from '../lib/storage';
 import { useTradition } from '../lib/tradition';
 import { Picker } from './Picker';
 import { Sheet } from './Sheet';
@@ -31,6 +31,8 @@ const { getToken, isSignedIn } = useAuth();
   const [dealt, setDealt] = useState<number[]>([]);
   const dealTimer = useRef<number | undefined>(undefined);
   const [armed, setArmed] = useState(false);
+  const [armedNew, setArmedNew] = useState(false);
+  const armNewTimer = useRef<number | undefined>(undefined);
   const armTimer = useRef<number | undefined>(undefined);
   const [copyText, setCopyText] = useState<string | null>(null);
   const [question, setQuestion] = useState('');
@@ -109,6 +111,28 @@ const { getToken, isSignedIn } = useAuth();
     setArmed(false);
   };
 
+  // Wipe the table and start a clean reading. Keeps the chosen tradition and reversal setting.
+  const hasAnyCards = Object.values(read.cards).some((arr) => arr.some(Boolean));
+
+  const newReading = () => {
+    if (hasAnyCards && !armedNew) {
+      setArmedNew(true);
+      window.clearTimeout(armNewTimer.current);
+      armNewTimer.current = window.setTimeout(() => setArmedNew(false), 3000);
+      return;
+    }
+    setRead((r) => ({ ...defaultRead(), tradition: r.tradition, rev: r.rev }));
+    setPick(null);
+    setDealt([]);
+    setQuestion('');
+    setNotes('');
+    setSaveMsg(null);
+    setCopyText(null);
+    setArmed(false);
+    setArmedNew(false);
+    window.scrollTo(0, 0);
+  };
+
   const copy = async () => {
     const text = readingText(sp, entries, reversals, T, question.trim());
     try {
@@ -160,7 +184,12 @@ const { getToken, isSignedIn } = useAuth();
   const filled = entries.length;
   return (
     <>
-      <h1>Read</h1>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+        <h1 style={{ margin: 0 }}>Read</h1>
+        <button type="button" className="btn ghost sm" onClick={newReading}>
+          {armedNew ? 'Tap again to clear all' : 'New reading'}
+        </button>
+      </div>
 
       <label className="lbl" htmlFor="sel-spread">
         Spread
