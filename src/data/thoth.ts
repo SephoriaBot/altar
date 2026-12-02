@@ -14,6 +14,7 @@
 
 import type { Arc, Card, Element, SuitDef } from '../types';
 import { CARDS as BASE } from './cards';
+import { T_LONG } from './thoth-long';
 import { ROMAN } from './lore';
 
 type Suit = Exclude<Arc, 'major'>;
@@ -226,3 +227,9 @@ export const T_CARDS: Card[] = BASE.map((b) => {
     words: buildWords([name, b.name, f[4], ...(court ? [] : [kwU[0]])], [...T_SUITS[suit].syn.split(' '), ...(b.num ? [String(b.num)] : []), ...(court ? ['court'] : [])]),
   };
 });
+
+// Swap in the longer interpretations where they exist; other cards keep the short text above.
+for (const c of T_CARDS) {
+  const long = T_LONG[c.key];
+  if (long) c.up = long;
+}
