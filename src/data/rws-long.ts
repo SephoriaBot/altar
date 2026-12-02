@@ -92,4 +92,228 @@ export const RWS_LONG: Record<string, [string, string]> = {
     "A cycle is complete, and you have arrived. The World stands for wholeness, accomplishment and the satisfaction of finishing something meaningful. Celebrate what you have done and take in how far you have come. A new chapter is waiting, and you carry everything you have learned into it.",
     "You are close to the finish line but something is unresolved. It could be a loose end, a fear of finishing, or difficulty letting go of one chapter to begin another. Identify what is left to do and see it through. Closure is within reach, and it is yours to complete.",
   ],
+  'Ace of Wands': [
+    "A spark of inspiration, energy or ambition is arriving. This is the raw start of something you feel drawn to, whether a project, a creative idea or a new burst of drive. You do not need the whole plan yet. Act on the enthusiasm while it is fresh and let momentum carry you into the first steps.",
+    "The spark is there but it is not catching. You may be facing delays, low energy or an idea that fizzles before it begins. Check whether you are waiting for perfect conditions or whether this is truly not the right fire for you. Rest, then try again with something that excites you.",
+  ],
+  'Two of Wands': [
+    "You have made some progress and are now deciding what comes next. The world is in your hands, and it is time to plan beyond what is familiar. Look at the bigger picture, weigh your options, and commit to a direction. Comfort is nice, but the next stage will ask you to step further out.",
+    "Fear of the unknown or uncertainty about the plan is keeping you close to home. You may be overplanning, or hesitating because the next step feels too big. Take a small step that tests the waters. Staying put is a choice too, so make sure it is yours.",
+  ],
+  'Three of Wands': [
+    "Your efforts are beginning to pay off, and you can see the horizon. Plans you set in motion are returning results or opportunities, and it is time to look ahead and expand. Be patient with timing while staying ready for what is coming in. Your foresight is working in your favor.",
+    "Delays, miscommunication or results that are slower than expected are testing your patience. You may be waiting on something outside your control. Revisit the plan, check for gaps, and stay flexible. Frustration is a signal to adjust, not to give up the vision.",
+  ],
+  'Four of Wands': [
+    "A moment of celebration, stability and belonging. A milestone is reached, a home is made welcoming, or people gather around good news. Let yourself enjoy it and share it with the people who matter. This is a happy, grounded pause worth savoring.",
+    "Something is unsettled at home or within your community. You may feel out of place, or a celebration is delayed or less joyful than hoped. Tension in the group deserves honest attention. Build the sense of belonging deliberately, one honest conversation at a time.",
+  ],
+  'Five of Wands': [
+    "Competing voices, friction and a lot of energy pulling in different directions. This can be healthy competition or simply chaos, with everyone sure they are right. Hold your ground, but listen too. Disagreement here can sharpen the outcome if it is not allowed to turn personal.",
+    "Conflict is easing, or you are avoiding a disagreement that needs to happen. It may also point to tension that is simmering instead of being resolved. Look for common ground and decide which battles are worth the effort. Peace comes faster when someone is willing to speak plainly.",
+  ],
+  'Six of Wands': [
+    "Recognition and a well-earned win. Your hard work is seen, and others are cheering you on. Accept the praise and let it build your confidence. Victory feels best when you remember the people who helped you get here.",
+    "The recognition you hoped for is delayed, or the win feels hollow. You may be doubting yourself, or struggling with pride and a fear of failure. Measure success by your own standards, not only by applause. Your effort still counts even when nobody is watching.",
+  ],
+  'Seven of Wands': [
+    "You are defending a position, and you have the high ground. Others may challenge you, but you have good reason to stand firm. Hold your ground with confidence and stay clear about what you believe in. Resistance is a sign that what you are protecting matters.",
+    "You feel worn down by constantly defending yourself, or you are giving ground you should hold. Exhaustion and overwhelm can make it tempting to quit or to lash out. Choose where to spend your energy. It is okay to step back from fights that are not yours.",
+  ],
+  'Eight of Wands': [
+    "Things are moving quickly. News, travel, messages and progress all arrive in a rush after a stall. Stay alert and respond fast, because the momentum will not wait. This is a good moment to act decisively and clear the backlog.",
+    "Delays, mix-ups or too much happening at once. You may feel scattered, or stuck waiting for something to move. Slow down and check the details instead of rushing. Haste right now can cost more time than patience would.",
+  ],
+  'Nine of Wands': [
+    "You are tired but still standing. You have been through a lot, and the last stretch is the hardest. Stay watchful and draw on your resilience, but remember that you do not have to do it all alone. Rest if you can, then keep going.",
+    "Exhaustion and defensiveness are wearing you down. You may be pushing through when you need to stop, or holding onto old wounds that make you guarded. Ask for help and let some walls come down. Burnout is a message, not a weakness.",
+  ],
+  'Ten of Wands': [
+    "You are carrying a heavy load, and you can see the end of the road. Responsibility, obligation and effort have piled up, often because you kept saying yes. Keep going, but look at what you can set down or share. The finish line is near.",
+    "The burden has become too much, or you are finally putting it down. You may be overcommitted and close to burnout, or ready to delegate and release what is not yours. Be honest about your limits. Asking for help is not failure, it is good management.",
+  ],
+  'Page of Wands': [
+    "Curious, energetic and ready to explore. A new idea, a message about an opportunity or a spirited beginner's attitude is showing up. Follow the excitement and try something new, without worrying about being an expert yet. Enthusiasm is the best fuel right now.",
+    "Big ideas without follow-through, or enthusiasm that burns out quickly. You may be waiting for the perfect moment or feeling held back by self-doubt. Pick one small thing and do it. Practice turns passing sparks into real skill.",
+  ],
+  'Knight of Wands': [
+    "Charging ahead with passion, charm and energy. This is a bold, adventurous period, full of action and enthusiasm. Move with purpose and enjoy the pace. Just keep an eye on where you are headed, so that speed does not become recklessness.",
+    "Impulsiveness, impatience or a stop-start approach. Energy may be scattered, or promises made in excitement may not be kept. Slow down and think before you leap. Channel the fire into one clear direction.",
+  ],
+  'Queen of Wands': [
+    "Confident, warm and magnetic. This Queen leads with passion and generosity, and she is comfortable in her own skin. Step into your full self, take up space and encourage others to do the same. Your charisma and creativity are at their best right now.",
+    "Confidence is shaky, or you are being demanding, jealous or domineering. You may be burning out from giving too much, or hiding your light to avoid conflict. Reconnect with what you love and set healthy boundaries. Warmth should heat the room, not scorch it.",
+  ],
+  'King of Wands': [
+    "A visionary leader who turns ideas into action. This King combines big-picture thinking with the courage to take charge. Lead with honesty and confidence, and inspire others through your example. You have the drive and the experience to make the vision real.",
+    "Leadership has turned controlling, impulsive or overbearing. You may be making big promises, ignoring advice, or expecting too much from yourself or others. Pause and reconsider the plan. Real authority listens as well as it commands.",
+  ],
+  'Ace of Cups': [
+    "Your heart is opening to something new. This is an offering of love, compassion, creativity or emotional renewal. Let yourself receive it and respond with generosity. A new feeling, friendship or spiritual spark is flowing in, so stay open.",
+    "Emotions feel blocked, or love is being held at a distance. You may be avoiding vulnerability, feeling empty or struggling to receive care. Tend to your own heart first. The cup can be refilled, but you have to let it be filled.",
+  ],
+  'Two of Cups': [
+    "A real connection between two people, built on mutual respect and affection. This can be romance, a close friendship or a partnership where each side gives and receives. Be open and honest. The bond grows stronger when both people show up equally.",
+    "A relationship is out of balance, or communication has broken down. One side may be giving more, or there is mistrust, distance or a quarrel to repair. Speak honestly about what you each need. Connection can be restored when both are willing.",
+  ],
+  'Three of Cups': [
+    "Joy shared with friends. This card celebrates community, support and the happiness of being among people who care about you. Say yes to the invitation and make time for connection. Good company is part of good health.",
+    "Overindulgence, gossip or a friend group that has grown strained. You may be feeling left out, or too tangled in social drama. Spend time with people who feel genuinely supportive. Quality matters more than quantity here.",
+  ],
+  'Four of Cups': [
+    "You are feeling bored, withdrawn or unmoved by what is in front of you. Something new may be on offer, but you are too focused inward to notice. Take time to reflect on what you really want. An open hand might be waiting just outside your attention.",
+    "A fog of apathy is lifting, and you are ready to see what you were missing. Or you are still turning away from opportunities out of habit. Look up and engage with what is being offered. Motivation often follows action, not the other way around.",
+  ],
+  'Five of Cups': [
+    "Grief and regret are taking up most of your attention. You are looking at what was lost, and it hurts. Allow the sadness, but remember that something remains standing behind you. When you are ready, turn around and see what is still there.",
+    "You are starting to move past loss and turn toward what remains. Healing, forgiveness and acceptance are beginning. Or you are stuck in the sorrow and need support to shift. Be gentle with yourself and take small steps forward.",
+  ],
+  'Six of Cups': [
+    "Memory, nostalgia and the warmth of the past. An old friend, a childhood place or a simple kindness comes back into your life. Let yourself enjoy the sweetness, and notice what it is teaching you about what you value. Gentle generosity is part of this card.",
+    "You may be stuck in the past or idealizing how things used to be. It can also point to an unresolved memory that is asking for attention. Honor what was, then bring your focus back to the present. Growth means carrying the best of the past with you.",
+  ],
+  'Seven of Cups': [
+    "Many options, many dreams, and not all of them real. Imagination is running wild, and choices glitter in every direction. Enjoy the daydreaming, but sort the fantasies from the practical possibilities. Pick the one worth acting on.",
+    "Clarity is arriving, and you are narrowing your choices. You may be tired of illusions and ready to commit. Or you are overwhelmed and avoiding decisions. Get honest about what is realistic and take one concrete step.",
+  ],
+  'Eight of Cups': [
+    "You are walking away from something that no longer fulfills you, even though it was not easy to leave. This is a conscious choice to search for deeper meaning. Trust your instinct that there is more for you. Letting go makes room for what is next.",
+    "You are hesitating to leave, or leaving without a clear reason. You may be drifting, running away from a problem or clinging to something that no longer fits. Ask what you are really searching for. The answer may require facing something, not fleeing it.",
+  ],
+  'Nine of Cups': [
+    "Satisfaction and a wish fulfilled. You have worked for this, and it is okay to enjoy the pleasure and comfort it brings. Savor it fully and share the abundance if you can. Contentment is a real accomplishment.",
+    "A hollow success, or enjoyment that has become excess. You may be chasing pleasure to fill a gap that it cannot fill, or feeling that what you wished for is less satisfying than expected. Check what you truly want underneath the wish. Real fulfillment comes from within.",
+  ],
+  'Ten of Cups': [
+    "Emotional fulfillment, a loving home and lasting happiness. This is the picture of a family or community that feels safe and joyful. Appreciate what you have built and who you share it with. Harmony is not an accident, it is cared for.",
+    "Disconnection, family tension or a gap between how things look and how they feel. A perfect image may be hiding real strain. Name what is out of tune and work toward honest repair. The happiness you want can be built with small, sincere efforts.",
+  ],
+  'Page of Cups': [
+    "A tender message, a creative idea or an invitation arrives. This is a gentle, curious energy that asks you to follow your intuition. Be open to surprise and let your imagination play. A small emotional gesture may mean more than it seems.",
+    "Feelings are raw, and creative inspiration is blocked. You may be overly sensitive, daydreaming instead of doing, or hesitating to share what is in your heart. Give your emotions room, then express them in a safe way. Imagination needs practice to flow.",
+  ],
+  'Knight of Cups': [
+    "A romantic, idealistic arrival: an offer, an invitation or a heartfelt gesture. This Knight follows his heart and brings charm and creativity. Respond with openness, and keep your feet on the ground. Romance is wonderful when it is also honest.",
+    "Charm without substance, moodiness or unrealistic expectations. Someone may be all talk, or you may be lost in fantasy. Look at actions instead of promises. Feelings are real, but they need to be matched with follow-through.",
+  ],
+  'Queen of Cups': [
+    "Compassionate, intuitive and emotionally wise. This Queen listens deeply and cares without losing herself. Trust your inner voice, offer support gently and keep your own well filled. Emotional intelligence is your strength now.",
+    "Boundaries are blurry, and you may be absorbing everyone else's feelings. Codependency, martyrdom or emotional overwhelm can leave you drained. Take space to find your own feelings again. Compassion needs limits to stay healthy.",
+  ],
+  'King of Cups': [
+    "Emotional balance and steady wisdom. This King feels deeply and stays composed, offering calm guidance and generous support. Lead with both heart and head. Diplomacy and maturity are available to you right now.",
+    "Feelings are being suppressed, or they are being used to manipulate. Moodiness, coldness or emotional volatility can strain relationships. Find healthy ways to express what you feel. Balance comes from acknowledging emotion, not burying it.",
+  ],
+  'Ace of Swords': [
+    "A breakthrough of clarity and truth. A sharp idea, a clear decision or a moment of seeing things as they are cuts through confusion. Speak plainly and act on what you now understand. This is a powerful beginning for anything that needs honesty.",
+    "Confusion, or a truth used too harshly. Your thinking may be clouded, or words may be landing as a weapon. Slow down and get the facts straight. Clarity is available once you stop forcing it.",
+  ],
+  'Two of Swords': [
+    "A difficult decision with no easy answer. You may be avoiding the choice by keeping your guard up and your eyes closed. Gather the information you are missing and listen to your gut. A stalemate only lasts as long as you refuse to look.",
+    "Indecision is dragging on, or you are overwhelmed by information and options. A choice may be forced on you before you feel ready. Trust your own judgment and make the best decision you can with what you have. Waiting for certainty can cost more than choosing.",
+  ],
+  'Three of Swords': [
+    "Heartbreak, grief or a painful truth. It hurts because it is real, and it deserves to be felt instead of brushed aside. Let yourself grieve, and be gentle with yourself while you do. Pain this clear can also show you what matters most.",
+    "Healing is starting, and you are beginning to release the pain. Or you are holding it in and it needs somewhere to go. Forgiveness, toward yourself or others, can ease the weight. Time and honest expression help the wound close.",
+  ],
+  'Four of Swords': [
+    "Rest, recovery and quiet. After stress or conflict, your mind and body need time to recharge. Step back without guilt and let yourself heal. Rest is part of the work, not a break from it.",
+    "Restlessness, burnout or a return to activity before you are ready. You may be unable to rest, or rushing back into things too soon. Listen to what your body and mind are asking for. Real recovery cannot be skipped.",
+  ],
+  'Five of Swords': [
+    "A conflict that may cost more than it is worth. Someone wins, but at a price, and the aftermath feels hollow. Ask whether this fight is really worth it and whether pride is driving it. Sometimes the strongest move is to walk away.",
+    "Reconciliation, regret or the end of a fight. You may be ready to let it go, or still carrying resentment about what happened. Consider making amends where you can. Moving on frees you more than being right ever will.",
+  ],
+  'Six of Swords': [
+    "A gradual move toward calmer waters. You are leaving something difficult behind, and while the journey is quiet and a little sad, it leads somewhere better. Carry only what you need. Healing is happening, even if slowly.",
+    "You are resisting the transition, or carrying emotional baggage that makes it harder to move on. Unfinished business may be pulling you back. Take time to process what you need to, then let the current carry you. Moving on is easier with lighter luggage.",
+  ],
+  'Seven of Swords': [
+    "Strategy, stealth or a bit of sneakiness. You may be acting alone or avoiding a direct approach, or someone else may not be fully honest with you. Ask whether this path is truly the one you want to take. Cleverness works best when it is paired with integrity.",
+    "A confession, a conscience that will not let you rest, or being found out. You may be ready to come clean, or to rethink a risky plan. Honesty now is less costly than hiding later. A clear conscience is worth more than a clever escape.",
+  ],
+  'Eight of Swords': [
+    "You feel trapped, but the bindings are looser than they appear. Limiting beliefs, fear or self-doubt are building the walls. Look closely at what is really stopping you and which of those limits you can set down. You have more freedom than you think.",
+    "You are starting to see a way out and reclaim your power. The blindfold is loosening, and new perspective is possible. Take one step at a time, and trust yourself. Freedom begins when you choose to move.",
+  ],
+  'Nine of Swords': [
+    "Worry, anxiety and sleepless nights. Your mind is replaying fears, and in the dark they feel bigger than they really are. Talk to someone you trust and look at what is real instead of what is imagined. Many of these thoughts shrink in daylight.",
+    "The worst of the anxiety is easing, or it is time to reach out for help. You may be breaking a cycle of dread, or hiding how bad it has gotten. Be honest about what you are feeling and get support. You do not have to carry this alone.",
+  ],
+  'Ten of Swords': [
+    "A painful ending, and the worst is behind you. It may feel like rock bottom, but there is nowhere further to fall. Let it be over and allow yourself to recover. Dawn is already on the horizon.",
+    "You are slowly recovering, or dragging out an ending that has already happened. Resisting the end only prolongs the pain. Accept what has finished and start rebuilding. Survival is its own kind of strength.",
+  ],
+  'Page of Swords': [
+    "A sharp, curious mind eager to learn. Ideas are flowing, and you are full of questions and quick observations. Gather information, speak up and keep learning. Curiosity is a real strength right now.",
+    "Gossip, haste or careless words. Thoughts may be scattered, or you may be speaking before thinking. Slow down and check your facts. A sharp tongue works best when it is aimed with care.",
+  ],
+  'Knight of Swords': [
+    "Charging ahead with sharp intent and fast thinking. You are direct, ambitious and focused on a goal. Speed can help if it is aimed well. Keep an eye on how your words land as you move.",
+    "Impulsive action, tactlessness or burning out. You may be rushing in without a plan or running over people along the way. Pause, listen and aim before you strike. Momentum is only useful if it goes somewhere.",
+  ],
+  'Queen of Swords': [
+    "Clear, honest and discerning. This Queen sees through excuses and speaks the truth with composure. Rely on independent thinking and clear boundaries. Her honesty is a gift when it is paired with fairness.",
+    "A sharp tongue, coldness or bitterness. You may be criticizing too harshly or shutting people out to avoid being hurt. Let a little warmth in without giving up your clarity. Truth lands better with kindness.",
+  ],
+  'King of Swords': [
+    "Intellectual authority, truth and fairness. This King uses logic and ethics to make sound decisions. Think clearly, speak with integrity and let reason guide you. Good judgment is available to you now.",
+    "Cold logic, manipulation or authority used unfairly. Someone may be using intelligence as a weapon, or rules are being applied without compassion. Balance reason with empathy. Power without fairness loses its credibility.",
+  ],
+  'Ace of Pentacles': [
+    "A tangible new opportunity in money, work, health or home. This is the seed of something solid and real. Plant it with care and give it time to grow. Practical first steps now can build lasting security.",
+    "A missed opportunity, shaky start or a scarcity mindset. You may be too cautious to act, or rushing without a plan. Look again at what is being offered and what you need to make it work. Opportunity often returns when you are ready for it.",
+  ],
+  'Two of Pentacles': [
+    "Juggling several demands and keeping them in motion. You are adapting well, but it takes constant attention. Prioritize and stay flexible. A little rhythm and humor go a long way.",
+    "Overwhelm, disorganization or a dropped ball. You may be stretched too thin and unable to keep up. Decide what truly matters and let the rest wait. Balance is something you rebuild, not something you maintain forever.",
+  ],
+  'Three of Pentacles': [
+    "Skilled teamwork builds something lasting. Your work is valued, and collaboration brings out the best in everyone. Ask for feedback and share the credit. Craftsmanship shows when people work well together.",
+    "A lack of cooperation, poor quality or going it alone when you need help. Standards may be slipping, or roles are unclear. Communicate expectations and invite others in. Good work is rarely done in isolation.",
+  ],
+  'Four of Pentacles': [
+    "Holding tight to what you have, whether for security or from fear. Stability is good, but a clenched fist cannot receive anything new. Ask whether you are protecting or hoarding. A little openness may serve you better.",
+    "Loosening the grip, whether by choice or through overspending. You may be learning to share, or letting go of control in a healthy way. Or you may be spending to avoid insecurity. Aim for a middle ground between holding and releasing.",
+  ],
+  'Five of Pentacles': [
+    "Hardship, loss or feeling left out in the cold. Help may be closer than you think, even if it is hard to ask for. Reach out to those who can support you. Difficult times pass, and you do not have to face this alone.",
+    "Things are beginning to improve, and help is arriving. Or you are refusing support out of pride or shame. Accept assistance and recognize the worth you still have. Recovery begins when you let someone in.",
+  ],
+  'Six of Pentacles': [
+    "Giving and receiving in balance. Generosity, fair exchange and shared resources flow in both directions. Offer help where you can and accept it when you need it. Healthy giving has no strings attached.",
+    "An imbalance in giving, strings attached or one-sided generosity. Someone may be keeping score, or you may be giving beyond your means. Look at who holds the power in the exchange. Fairness is part of true generosity.",
+  ],
+  'Seven of Pentacles': [
+    "Pause and assess your growth. You have put in long effort and the harvest is slow. Check what is working and what needs adjusting. Patience pays off when your effort is aimed well.",
+    "Impatience or effort that is not producing the results you hoped for. You may be putting energy into the wrong area, or giving up too soon. Reassess your approach and be honest about what is worth continuing. A change of direction is not a failure.",
+  ],
+  'Eight of Pentacles': [
+    "Dedicated practice builds real skill. You are putting in the focused work, one detail at a time. Commit to the process and take pride in the craft. Mastery comes from steady, patient effort.",
+    "Perfectionism, boredom or a grind that has lost its meaning. You may be repeating the same task without growth, or losing focus. Reconnect with why you started. Quality comes from care, not from overwork.",
+  ],
+  'Nine of Pentacles': [
+    "Self-made comfort and independence. You have earned your ease through discipline and effort. Enjoy the rewards and appreciate your own accomplishments. Luxury feels best when you know you built it.",
+    "Appearance over substance, or reliance on others for your comfort. You may be overspending, overworking to maintain a lifestyle or feeling financially unsteady. Look at what security means for you. True independence is more than a nice surface.",
+  ],
+  'Ten of Pentacles': [
+    "Lasting security, family and legacy. This is wealth that is built over time and shared across generations. Invest in the foundations that will outlast you. Stability and belonging are within reach.",
+    "Instability, a family dispute or a loss that shakes your sense of security. Success may be fleeting, or inheritance and money may be causing tension. Reinforce the foundations and communicate openly. Real wealth includes strong relationships.",
+  ],
+  'Page of Pentacles': [
+    "A student of a practical goal. You are curious about building something real, whether a skill, a career or a financial plan. Start small and be patient with the learning. A steady beginning leads to solid results.",
+    "Lack of progress, procrastination or goals that are not grounded. You may be dreaming without doing, or losing focus. Break the goal into small, concrete steps. Even a little action beats a perfect plan.",
+  ],
+  'Knight of Pentacles': [
+    "Reliable, patient and thorough. This Knight takes steady steps and sees things through. Keep to your routine and do the work properly. Slow progress still gets you where you are going.",
+    "Stagnation, boredom or workaholism. You may be stuck in a rut, or so focused on doing it perfectly that you do not move. Break routine a little and let some flexibility in. Steady does not have to mean stuck.",
+  ],
+  'Queen of Pentacles': [
+    "Practical warmth that helps a home and its resources flourish. This Queen is nurturing, resourceful and generous, and she knows how to make a space feel secure. Care for your surroundings and the people in them. Abundance grows through steady attention.",
+    "Overextension, self-neglect or being preoccupied with security. You may be so busy taking care of everyone else that your own needs fall away. Rebalance work, home and rest. A well-cared-for caregiver is better for everyone.",
+  ],
+  'King of Pentacles': [
+    "A secure builder who shares wealth wisely. This King is steady, successful and generous, with a strong sense of responsibility. Lead with patience and practical wisdom. Abundance is best when it supports others too.",
+    "Materialism, stubbornness or poor money habits. You may be placing too much value on possessions or status, or refusing to adapt. Revisit what you actually value. Wealth means more when it serves a purpose beyond itself.",
+  ],
 };
