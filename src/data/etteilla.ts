@@ -18,6 +18,7 @@
 
 import type { Arc, Card, SuitDef } from '../types';
 import { CARDS as BASE } from './cards';
+import { E_LONG } from './etteilla-long';
 
 type Suit = Exclude<Arc, 'major'>;
 
@@ -206,3 +207,12 @@ export const E_CARDS: Card[] = BASE.map((b) => {
     words: buildWords([name, b.name], [...E_SUITS[suit].syn.split(' '), ...(b.num ? [String(b.num)] : []), ...(court ? ['court'] : []), ...(rank === 'Cavalier' ? ['knight'] : []), ...(rank === 'Dame' ? ['queen'] : []), ...(rank === 'Roi' ? ['king'] : []), ...(rank === 'Valet' ? ['page'] : [])]),
   };
 });
+
+// Swap in the longer interpretations where they exist; other cards keep the short text above.
+for (const c of E_CARDS) {
+  const long = E_LONG[c.key];
+  if (long) {
+    c.up = long[0];
+    c.rev = long[1];
+  }
+}
