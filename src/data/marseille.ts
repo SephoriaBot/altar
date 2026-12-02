@@ -12,6 +12,7 @@
 
 import type { Arc, Card, SuitDef } from '../types';
 import { CARDS as BASE } from './cards';
+import { M_LONG } from './marseille-long';
 
 type Suit = Exclude<Arc, 'major'>;
 
@@ -284,3 +285,9 @@ export const M_CARDS: Card[] = BASE.map((b) => {
     words: buildWords([name, b.name], [...M_SUITS[suit].syn.split(' '), ...(b.num ? [String(b.num)] : []), ...(court ? ['court'] : []), ...(rank === 'Knight' ? ['cavalier'] : [])]),
   };
 });
+
+// Swap in the longer interpretations where they exist; other cards keep the short text above.
+for (const c of M_CARDS) {
+  const long = M_LONG[c.key];
+  if (long) c.up = long;
+}
