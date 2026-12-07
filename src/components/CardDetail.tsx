@@ -2,6 +2,7 @@ import type { Card } from '../types';
 import { TH } from '../data/lore';
 import { cardArt } from '../lib/art';
 import { cardByKey, pairsFor, toneWord } from '../lib/engine';
+import { SECTIONS } from '../data/card-sections';
 import { cardFacts } from '../lib/facts';
 import { useTradition } from '../lib/tradition';
 import { Sheet } from './Sheet';
@@ -9,6 +10,14 @@ import { Sheet } from './Sheet';
 export function CardDetail({ card, onClose, onOpen }: { card: Card | null; onClose: () => void; onOpen: (c: Card) => void }) {
   const T = useTradition();
   const pairs = card ? pairsFor(card.key, T) : [];
+  const sections = card ? SECTIONS[card.key] : undefined;
+  const topics: [string, [string, string]][] = sections
+    ? [
+        ['Love', sections.love],
+        ['Money', sections.money],
+        ['Personal life', sections.life],
+      ]
+    : [];
   return (
     <Sheet open={!!card} onClose={onClose}>
       {card && (
@@ -47,6 +56,17 @@ export function CardDetail({ card, onClose, onOpen }: { card: Card | null; onClo
                 <p>{card.rev}</p>
               </>
             )}
+            {topics.map(([label, [upText, revText]]) => (
+              <div key={label}>
+                <h3>{label}</h3>
+                <p>{upText}</p>
+                {T.reversals && (
+                  <p className="muted">
+                    <strong>Reversed:</strong> {revText}
+                  </p>
+                )}
+              </div>
+            ))}
             <h3>Themes</h3>
             <div>{card.themes.map((t) => <span className="kw" key={t}>{TH[t]?.label ?? t}</span>)}</div>
             {pairs.length > 0 && (
