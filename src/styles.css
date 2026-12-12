@@ -1956,41 +1956,25 @@ dialog.sheet::backdrop {
   object-fit: contain;
 }
 
-/* ---------- tarot card glow + smoother rendering ---------- */
-
-.home-tarot-card {
-  position: relative;
-}
+/* ---------- tarot card: white backing + soft static glow ---------- */
 
 .home-tarot-card-inner {
-  transform: translateZ(0);
-  backface-visibility: hidden;
-  border-color: color-mix(in srgb, var(--brand) 45%, var(--line));
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--brand) 25%, transparent),
-    0 0 16px color-mix(in srgb, var(--brand) 28%, transparent),
-    0 0 40px color-mix(in srgb, var(--blush) 22%, transparent),
-    0 8px 20px rgba(68, 48, 74, 0.12);
-}
-
-/* soft breathing halo behind the card; animates opacity only so it stays smooth */
-.home-tarot-card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
+  background: #ffffff;
+  border: 0;
   border-radius: 15px;
+  overflow: hidden;
+  transform: none;
+  backface-visibility: visible;
   box-shadow:
-    0 0 26px color-mix(in srgb, var(--brand) 35%, transparent),
-    0 0 60px color-mix(in srgb, var(--blush) 25%, transparent);
-  opacity: 0.4;
-  pointer-events: none;
-  will-change: opacity;
-  animation: tarot-glow 4.5s ease-in-out infinite;
+    0 0 14px color-mix(in srgb, var(--brand) 30%, transparent),
+    0 0 36px color-mix(in srgb, var(--blush) 22%, transparent);
 }
 
-@keyframes tarot-glow {
-  0%, 100% { opacity: 0.35; }
-  50% { opacity: 1; }
+.home-tarot-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #ffffff;
 }
 
 /* revealed card fades in instead of popping */
@@ -1999,16 +1983,12 @@ dialog.sheet::backdrop {
 }
 
 @keyframes reveal-in {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-tarot-card::after,
   .home-daily-draw-reveal {
     animation: none;
-  }
-  .home-tarot-card::after {
-    opacity: 0.6;
   }
 }
